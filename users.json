@@ -1,0 +1,62 @@
+{
+    "users": [
+        {
+            "username": "rhea",
+            "password": "rhea"
+        },
+        {
+            "username": null,
+            "password": null
+        },
+        {
+            "username": "wew",
+            "password": "$2y$10$FHIx\/pjmdbQnVCJqX.UiF.THqxspPEBmabNUp5kyOhrfGcob.ITd6"
+        },
+        {
+            "username": "Reyah",
+            "email": "reyahperolino@gmail.com",
+            "confirmpassword": "Reyah@2006_",
+            "password": "$2y$10$JpdG6GEIsDlOcpZ1oSi5cuVBBIkGqx5xRBwAVLrBH6eNyQp\/WbFH2",
+            "otp": 274722,
+            "otp_expiry": 1773624632
+        },
+        {
+            "username": "RHEAMAE",
+            "email": "reyahperolino@gmail.com",
+            "confirmpassword": "Reyah@2006_",
+            "password": "$2y$10$GDZGnIEA7szp4ZksE2.XpOX99zFztrZoeMEtL5TwzVhBbimQnYXrm"
+        },
+        {
+            "username": "RHEA",
+            "email": "reyahperolino@gmail.com",
+            "confirmpassword": "Reyah@2006_",
+            "password": "$2y$10$XiNm.7U5UrA2.BJ2rH4MO.NooHdwnRAbAyNTkHGVhfiOHbI8LNTUq",
+            "otp": 137572,
+            "otp_expiry": 1773190594
+        },
+        {
+            "username": "Mae",
+            "email": "reyahperolino@gmail.com",
+            "confirmpassword": "Reyah@2006_",
+            "password": "$2y$10$OtWHjn8.YQ3MWF1DM4xfSODdBCKSWaH.TNHj0u\/wFHTilvy9xoDZi",
+            "otp": 439233,
+            "otp_expiry": 1773190904
+        },
+        {
+            "username": "Maria",
+            "email": "reyahperolino@gmail.com",
+            "password": "$2y$10$BRAy\/BMV3h.WUinknKxsduBOsSm2LVZCjKxghk1kAS.vAnMzp4eD6",
+            "otp": 903287,
+            "otp_expiry": 1774175468,
+            "role": "student"
+        },
+        {
+            "username": "Berta",
+            "email": "reyahperolino@gmail.com",
+            "password": "$2y$10$oFt3CXDhQq9VycS6GICpkuDoSdToCo4qqnltmSLpwCr4YY7xzrgcS",
+            "otp": 780903,
+            "otp_expiry": 1773795456,
+            "role": "admin"
+        }
+    ]
+}

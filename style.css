@@ -1,0 +1,155 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body & background (same for all pages) */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+/* this line is for container */
+.container {
+    background:  whitesmoke;
+    padding: 40px 50px;
+    border-radius: 15px;
+    width: 400px;
+    max-width: 90%;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Titles */
+h1, h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+/* Subtitle / paragraph */
+p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* OTP style: center text, letter-spacing */
+input.otp {
+    text-align: center;
+    letter-spacing: 8px;
+}
+
+/* Input focus */
+input:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 8px rgba(79, 172, 254, 0.4);
+}
+
+/* Buttons (register, login, verify) */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #4facfe;
+    color: black;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #00c6ff;
+    transform: translateY(-2px);
+}
+
+/* Links under forms */
+.container h6, .container p.link-text {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #555;
+}
+
+.container h6 a, .container p.link-text a {
+    color: #4facfe;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container h6 a:hover, .container p.link-text a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard list style */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 15px;
+}
+
+ul li a {
+    display: inline-block;
+    text-decoration: none;
+    background: #4facfe;
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 100%;
+    text-align: center;
+    transition: 0.3s;
+}
+
+ul li a:hover {
+    background: #00c6ff;
+    transform: translateY(-2px);
+}
+
+/* Fade-in animation for all cards */
+@keyframes fadeIn {
+    0% {opacity: 0; transform: translateY(-10px);}
+    100% {opacity: 1; transform: translateY(0);}
+}
